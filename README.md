@@ -1,0 +1,3 @@
+# Modlist-Creator
+A small tool to copy mod names to a .txt file and also move the mods with the names from the .txt file to your downloads folder
+Maybe useful for filtering out Client-side-only mods when pushing a modpack to a server
