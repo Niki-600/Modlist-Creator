@@ -12,8 +12,8 @@ else
         exit 1
     fi
     for mod in "$DIRECTORY_TO_LIST"/*.jar; do
-    echo "$mod"
-    echo "$mod" >> ./modlist.txt
+    echo "${mod##*/}"
+    echo "${mod##*/}" >> ./modlist.txt
     done
 fi
 
